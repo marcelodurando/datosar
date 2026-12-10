@@ -835,11 +835,11 @@
                             </span>
                         </a>
                     </td>
-                    <td class="right tar" data-field="UltimoPrecio" data-order="839,500" data-quoteStyle='{"flash":"yes", "ElementToFlash": "17388-2" }'>
-                        839,50
+                    <td class="right tar" data-field="UltimoPrecio" data-order="848,500" data-quoteStyle='{"flash":"yes", "ElementToFlash": "17388-2" }'>
+                        848,50
                     </td>
-                    <td class="up text-right" data-field="Variacion" data-order="1,57" data-quoteStyle='{"ValueChange": false, "flash":"no", "CssChange":true}'>
-                        <i class="sprite-inline sprite-arrow mr5"></i><span class="ml15" data-field="Variacion">1,57</span>%
+                    <td class="up text-right" data-field="Variacion" data-order="2,66" data-quoteStyle='{"ValueChange": false, "flash":"no", "CssChange":true}'>
+                        <i class="sprite-inline sprite-arrow mr5"></i><span class="ml15" data-field="Variacion">2,66</span>%
                     </td>
                         <td class="highlightcompra tar pr15">-</td>
                         <td class="highlightcompra tar pr15" data-order="-">-</td>
@@ -859,7 +859,7 @@
                         826,50
                     </td>
                     <td class="tar">
-                        697.469.582
+                        858.407.318
                     </td>
                     <td>
                         <span class="flags star-empty" data-idtitulo="17388" onclick="ToogleFavorito(this)"></span>
@@ -879,11 +879,11 @@
                             </span>
                         </a>
                     </td>
-                    <td class="right tar" data-field="UltimoPrecio" data-order="0,507" data-quoteStyle='{"flash":"yes", "ElementToFlash": "148377-2" }'>
-                        0,51
+                    <td class="right tar" data-field="UltimoPrecio" data-order="0,515" data-quoteStyle='{"flash":"yes", "ElementToFlash": "148377-2" }'>
+                        0,52
                     </td>
-                    <td class="up text-right" data-field="Variacion" data-order="0,59" data-quoteStyle='{"ValueChange": false, "flash":"no", "CssChange":true}'>
-                        <i class="sprite-inline sprite-arrow mr5"></i><span class="ml15" data-field="Variacion">0,59</span>%
+                    <td class="up text-right" data-field="Variacion" data-order="2,18" data-quoteStyle='{"ValueChange": false, "flash":"no", "CssChange":true}'>
+                        <i class="sprite-inline sprite-arrow mr5"></i><span class="ml15" data-field="Variacion">2,18</span>%
                     </td>
                         <td class="highlightcompra tar pr15">-</td>
                         <td class="highlightcompra tar pr15" data-order="-">-</td>
@@ -896,21 +896,21 @@
                     <td data-field="Minimo" class="tar" data-quoteStyle='{"flash":"onchange"}' data-order="0,495">
                         0,50
                     </td>
-                    <td data-field="Maximo" class="tar" data-quoteStyle='{"flash":"onchange"}' data-order="0,512">
-                        0,51
+                    <td data-field="Maximo" class="tar" data-quoteStyle='{"flash":"onchange"}' data-order="0,516">
+                        0,52
                     </td>
                     <td data-field="UltimoCierre" class="tar" data-order="0,504">
                         0,50
                     </td>
                     <td class="tar">
-                        9.883
+                        13.708
                     </td>
                     <td>
                         <span class="flags star-empty" data-idtitulo="148377" onclick="ToogleFavorito(this)"></span>
                     </td>
                 </tr>
                 <tr data-tituloID="1320-2" data-cantidad="1">
-                    <td class="tal links down mw145" data-field="IDTitulo" 
+                    <td class="tal links up mw145" data-field="IDTitulo" 
                                                 data-quoteStyle='{"ValueChange": false, "flash":"no", "CssChange":true }'>
                         <i class="icono-simbolo mr10 fl bbar" data-toggle="tooltip" data-placement="top" title="Bbva"></i>
                         <a href="/Titulo/Index/1320" data-url="/Titulo/Index/1320" data-symbol="BBAR" data-toggle="tooltip" data-placement="top" title="Bbva">
@@ -923,11 +923,11 @@
                             </span>
                         </a>
                     </td>
-                    <td class="right tar" data-field="UltimoPrecio" data-order="4965,000" data-quoteStyle='{"flash":"yes", "ElementToFlash": "1320-2" }'>
-                        4.965,00
+                    <td class="right tar" data-field="UltimoPrecio" data-order="5010,000" data-quoteStyle='{"flash":"yes", "ElementToFlash": "1320-2" }'>
+                        5.010,00
                     </td>
-                    <td class="down text-right" data-field="Variacion" data-order="-0,35" data-quoteStyle='{"ValueChange": false, "flash":"no", "CssChange":true}'>
-                        <i class="sprite-inline sprite-arrow mr5"></i><span class="ml15" data-field="Variacion">-0,35</span>%
+                    <td class="up text-right" data-field="Variacion" data-order="0,55" data-quoteStyle='{"ValueChange": false, "flash":"no", "CssChange":true}'>
+                        <i class="sprite-inline sprite-arrow mr5"></i><span class="ml15" data-field="Variacion">0,55</span>%
                     </td>
                         <td class="highlightcompra tar pr15">-</td>
                         <td class="highlightcompra tar pr15" data-order="-">-</td>
@@ -937,8 +937,8 @@
                     <td data-field="Apertura" class="tar" data-order="4975,000">
                         4.975,00
                     </td>
-                    <td data-field="Minimo" class="tar" data-quoteStyle='{"flash":"onchange"}' data-order="4950,000">
-                        4.950,00
+                    <td data-field="Minimo" class="tar" data-quoteStyle='{"flash":"onchange"}' data-order="4885,000">
+                        4.885,00
                     </td>
                     <td data-field="Maximo" class="tar" data-quoteStyle='{"flash":"onchange"}' data-order="5185,000">
                         5.185,00
@@ -947,7 +947,7 @@
                         4.982,50
                     </td>
                     <td class="tar">
-                        1.998.560.020
+                        2.808.429.003
                     </td>
                     <td>
                         <span class="flags star-empty" data-idtitulo="1320" onclick="ToogleFavorito(this)"></span>
@@ -967,11 +967,11 @@
                             </span>
                         </a>
                     </td>
-                    <td class="right tar" data-field="UltimoPrecio" data-order="2,990" data-quoteStyle='{"flash":"yes", "ElementToFlash": "148378-2" }'>
-                        2,99
+                    <td class="right tar" data-field="UltimoPrecio" data-order="3,030" data-quoteStyle='{"flash":"yes", "ElementToFlash": "148378-2" }'>
+                        3,03
                     </td>
-                    <td class="up text-right" data-field="Variacion" data-order="0,33" data-quoteStyle='{"ValueChange": false, "flash":"no", "CssChange":true}'>
-                        <i class="sprite-inline sprite-arrow mr5"></i><span class="ml15" data-field="Variacion">0,33</span>%
+                    <td class="up text-right" data-field="Variacion" data-order="1,67" data-quoteStyle='{"ValueChange": false, "flash":"no", "CssChange":true}'>
+                        <i class="sprite-inline sprite-arrow mr5"></i><span class="ml15" data-field="Variacion">1,67</span>%
                     </td>
                         <td class="highlightcompra tar pr15">-</td>
                         <td class="highlightcompra tar pr15" data-order="-">-</td>
@@ -981,8 +981,8 @@
                     <td data-field="Apertura" class="tar" data-order="3,000">
                         3,00
                     </td>
-                    <td data-field="Minimo" class="tar" data-quoteStyle='{"flash":"onchange"}' data-order="2,990">
-                        2,99
+                    <td data-field="Minimo" class="tar" data-quoteStyle='{"flash":"onchange"}' data-order="2,950">
+                        2,95
                     </td>
                     <td data-field="Maximo" class="tar" data-quoteStyle='{"flash":"onchange"}' data-order="3,130">
                         3,13
@@ -991,7 +991,7 @@
                         2,98
                     </td>
                     <td class="tar">
-                        12.618
+                        13.272
                     </td>
                     <td>
                         <span class="flags star-empty" data-idtitulo="148378" onclick="ToogleFavorito(this)"></span>
@@ -1011,11 +1011,11 @@
                             </span>
                         </a>
                     </td>
-                    <td class="right tar" data-field="UltimoPrecio" data-order="9155,000" data-quoteStyle='{"flash":"yes", "ElementToFlash": "444-2" }'>
-                        9.155,00
+                    <td class="right tar" data-field="UltimoPrecio" data-order="9280,000" data-quoteStyle='{"flash":"yes", "ElementToFlash": "444-2" }'>
+                        9.280,00
                     </td>
-                    <td class="up text-right" data-field="Variacion" data-order="1,77" data-quoteStyle='{"ValueChange": false, "flash":"no", "CssChange":true}'>
-                        <i class="sprite-inline sprite-arrow mr5"></i><span class="ml15" data-field="Variacion">1,77</span>%
+                    <td class="up text-right" data-field="Variacion" data-order="3,16" data-quoteStyle='{"ValueChange": false, "flash":"no", "CssChange":true}'>
+                        <i class="sprite-inline sprite-arrow mr5"></i><span class="ml15" data-field="Variacion">3,16</span>%
                     </td>
                         <td class="highlightcompra tar pr15">-</td>
                         <td class="highlightcompra tar pr15" data-order="-">-</td>
@@ -1035,7 +1035,7 @@
                         8.995,00
                     </td>
                     <td class="tar">
-                        5.477.919.010
+                        7.792.789.000
                     </td>
                     <td>
                         <span class="flags star-empty" data-idtitulo="444" onclick="ToogleFavorito(this)"></span>
@@ -1055,11 +1055,11 @@
                             </span>
                         </a>
                     </td>
-                    <td class="right tar" data-field="UltimoPrecio" data-order="5,560" data-quoteStyle='{"flash":"yes", "ElementToFlash": "148380-2" }'>
-                        5,56
+                    <td class="right tar" data-field="UltimoPrecio" data-order="5,600" data-quoteStyle='{"flash":"yes", "ElementToFlash": "148380-2" }'>
+                        5,60
                     </td>
-                    <td class="up text-right" data-field="Variacion" data-order="0,90" data-quoteStyle='{"ValueChange": false, "flash":"no", "CssChange":true}'>
-                        <i class="sprite-inline sprite-arrow mr5"></i><span class="ml15" data-field="Variacion">0,90</span>%
+                    <td class="up text-right" data-field="Variacion" data-order="1,63" data-quoteStyle='{"ValueChange": false, "flash":"no", "CssChange":true}'>
+                        <i class="sprite-inline sprite-arrow mr5"></i><span class="ml15" data-field="Variacion">1,63</span>%
                     </td>
                         <td class="highlightcompra tar pr15">-</td>
                         <td class="highlightcompra tar pr15" data-order="-">-</td>
@@ -1075,11 +1075,11 @@
                     <td data-field="Maximo" class="tar" data-quoteStyle='{"flash":"onchange"}' data-order="5,690">
                         5,69
                     </td>
-                    <td data-field="UltimoCierre" class="tar" data-order="5,510">
-                        5,51
+                    <td data-field="UltimoCierre" class="tar" data-order="5,600">
+                        5,60
                     </td>
                     <td class="tar">
-                        21.630
+                        22.861
                     </td>
                     <td>
                         <span class="flags star-empty" data-idtitulo="148380" onclick="ToogleFavorito(this)"></span>
@@ -1099,11 +1099,11 @@
                             </span>
                         </a>
                     </td>
-                    <td class="right tar" data-field="UltimoPrecio" data-order="225,000" data-quoteStyle='{"flash":"yes", "ElementToFlash": "88356-2" }'>
-                        225,00
+                    <td class="right tar" data-field="UltimoPrecio" data-order="227,000" data-quoteStyle='{"flash":"yes", "ElementToFlash": "88356-2" }'>
+                        227,00
                     </td>
-                    <td class="up text-right" data-field="Variacion" data-order="1,80" data-quoteStyle='{"ValueChange": false, "flash":"no", "CssChange":true}'>
-                        <i class="sprite-inline sprite-arrow mr5"></i><span class="ml15" data-field="Variacion">1,80</span>%
+                    <td class="up text-right" data-field="Variacion" data-order="2,71" data-quoteStyle='{"ValueChange": false, "flash":"no", "CssChange":true}'>
+                        <i class="sprite-inline sprite-arrow mr5"></i><span class="ml15" data-field="Variacion">2,71</span>%
                     </td>
                         <td class="highlightcompra tar pr15">-</td>
                         <td class="highlightcompra tar pr15" data-order="-">-</td>
@@ -1123,7 +1123,7 @@
                         221,00
                     </td>
                     <td class="tar">
-                        2.354.335.765
+                        2.822.180.782
                     </td>
                     <td>
                         <span class="flags star-empty" data-idtitulo="88356" onclick="ToogleFavorito(this)"></span>
@@ -1143,11 +1143,11 @@
                             </span>
                         </a>
                     </td>
-                    <td class="right tar" data-field="UltimoPrecio" data-order="0,136" data-quoteStyle='{"flash":"yes", "ElementToFlash": "148382-2" }'>
+                    <td class="right tar" data-field="UltimoPrecio" data-order="0,139" data-quoteStyle='{"flash":"yes", "ElementToFlash": "148382-2" }'>
                         0,14
                     </td>
-                    <td class="up text-right" data-field="Variacion" data-order="2,25" data-quoteStyle='{"ValueChange": false, "flash":"no", "CssChange":true}'>
-                        <i class="sprite-inline sprite-arrow mr5"></i><span class="ml15" data-field="Variacion">2,25</span>%
+                    <td class="up text-right" data-field="Variacion" data-order="4,51" data-quoteStyle='{"ValueChange": false, "flash":"no", "CssChange":true}'>
+                        <i class="sprite-inline sprite-arrow mr5"></i><span class="ml15" data-field="Variacion">4,51</span>%
                     </td>
                         <td class="highlightcompra tar pr15">-</td>
                         <td class="highlightcompra tar pr15" data-order="-">-</td>
@@ -1160,14 +1160,14 @@
                     <td data-field="Minimo" class="tar" data-quoteStyle='{"flash":"onchange"}' data-order="0,131">
                         0,13
                     </td>
-                    <td data-field="Maximo" class="tar" data-quoteStyle='{"flash":"onchange"}' data-order="0,138">
+                    <td data-field="Maximo" class="tar" data-quoteStyle='{"flash":"onchange"}' data-order="0,139">
                         0,14
                     </td>
-                    <td data-field="UltimoCierre" class="tar" data-order="0,133">
-                        0,13
+                    <td data-field="UltimoCierre" class="tar" data-order="0,139">
+                        0,14
                     </td>
                     <td class="tar">
-                        5.432
+                        6.638
                     </td>
                     <td>
                         <span class="flags star-empty" data-idtitulo="148382" onclick="ToogleFavorito(this)"></span>
@@ -1187,11 +1187,11 @@
                             </span>
                         </a>
                     </td>
-                    <td class="right tar" data-field="UltimoPrecio" data-order="1827,000" data-quoteStyle='{"flash":"yes", "ElementToFlash": "773-2" }'>
-                        1.827,00
+                    <td class="right tar" data-field="UltimoPrecio" data-order="1840,000" data-quoteStyle='{"flash":"yes", "ElementToFlash": "773-2" }'>
+                        1.840,00
                     </td>
-                    <td class="up text-right" data-field="Variacion" data-order="1,05" data-quoteStyle='{"ValueChange": false, "flash":"no", "CssChange":true}'>
-                        <i class="sprite-inline sprite-arrow mr5"></i><span class="ml15" data-field="Variacion">1,05</span>%
+                    <td class="up text-right" data-field="Variacion" data-order="1,76" data-quoteStyle='{"ValueChange": false, "flash":"no", "CssChange":true}'>
+                        <i class="sprite-inline sprite-arrow mr5"></i><span class="ml15" data-field="Variacion">1,76</span>%
                     </td>
                         <td class="highlightcompra tar pr15">-</td>
                         <td class="highlightcompra tar pr15" data-order="-">-</td>
@@ -1211,14 +1211,14 @@
                         1.808,00
                     </td>
                     <td class="tar">
-                        2.083.783.143
+                        2.970.728.948
                     </td>
                     <td>
                         <span class="flags star-empty" data-idtitulo="773" onclick="ToogleFavorito(this)"></span>
                     </td>
                 </tr>
                 <tr data-tituloID="148384-2" data-cantidad="1">
-                    <td class="tal links up mw145" data-field="IDTitulo" 
+                    <td class="tal links neutral mw145" data-field="IDTitulo" 
                                                 data-quoteStyle='{"ValueChange": false, "flash":"no", "CssChange":true }'>
                         <i class="icono-simbolo mr10 fl cepud" data-toggle="tooltip" data-placement="top" title="Central Puerto Sa"></i>
                         <a href="/Titulo/Index/148384" data-url="/Titulo/Index/148384" data-symbol="CEPUD" data-toggle="tooltip" data-placement="top" title="Central Puerto Sa">
@@ -1231,11 +1231,11 @@
                             </span>
                         </a>
                     </td>
-                    <td class="right tar" data-field="UltimoPrecio" data-order="1,110" data-quoteStyle='{"flash":"yes", "ElementToFlash": "148384-2" }'>
-                        1,11
+                    <td class="right tar" data-field="UltimoPrecio" data-order="1,095" data-quoteStyle='{"flash":"yes", "ElementToFlash": "148384-2" }'>
+                        1,10
                     </td>
-                    <td class="up text-right" data-field="Variacion" data-order="1,36" data-quoteStyle='{"ValueChange": false, "flash":"no", "CssChange":true}'>
-                        <i class="sprite-inline sprite-arrow mr5"></i><span class="ml15" data-field="Variacion">1,36</span>%
+                    <td class="neutral text-right" data-field="Variacion" data-order="0" data-quoteStyle='{"ValueChange": false, "flash":"no", "CssChange":true}'>
+                        <i class="sprite-inline sprite-arrow mr5"></i><span class="ml15" data-field="Variacion">0</span>%
                     </td>
                         <td class="highlightcompra tar pr15">-</td>
                         <td class="highlightcompra tar pr15" data-order="-">-</td>
@@ -1255,7 +1255,7 @@
                         1,10
                     </td>
                     <td class="tar">
-                        34.770
+                        37.347
                     </td>
                     <td>
                         <span class="flags star-empty" data-idtitulo="148384" onclick="ToogleFavorito(this)"></span>
@@ -1275,11 +1275,11 @@
                             </span>
                         </a>
                     </td>
-                    <td class="right tar" data-field="UltimoPrecio" data-order="35,700" data-quoteStyle='{"flash":"yes", "ElementToFlash": "1016-2" }'>
-                        35,70
+                    <td class="right tar" data-field="UltimoPrecio" data-order="36,390" data-quoteStyle='{"flash":"yes", "ElementToFlash": "1016-2" }'>
+                        36,39
                     </td>
-                    <td class="down text-right" data-field="Variacion" data-order="-3,46" data-quoteStyle='{"ValueChange": false, "flash":"no", "CssChange":true}'>
-                        <i class="sprite-inline sprite-arrow mr5"></i><span class="ml15" data-field="Variacion">-3,46</span>%
+                    <td class="down text-right" data-field="Variacion" data-order="-1,59" data-quoteStyle='{"ValueChange": false, "flash":"no", "CssChange":true}'>
+                        <i class="sprite-inline sprite-arrow mr5"></i><span class="ml15" data-field="Variacion">-1,59</span>%
                     </td>
                         <td class="highlightcompra tar pr15">-</td>
                         <td class="highlightcompra tar pr15" data-order="-">-</td>
@@ -1289,8 +1289,8 @@
                     <td data-field="Apertura" class="tar" data-order="37,000">
                         37,00
                     </td>
-                    <td data-field="Minimo" class="tar" data-quoteStyle='{"flash":"onchange"}' data-order="35,400">
-                        35,40
+                    <td data-field="Minimo" class="tar" data-quoteStyle='{"flash":"onchange"}' data-order="35,000">
+                        35,00
                     </td>
                     <td data-field="Maximo" class="tar" data-quoteStyle='{"flash":"onchange"}' data-order="37,750">
                         37,75
@@ -1299,7 +1299,7 @@
                         36,98
                     </td>
                     <td class="tar">
-                        94.127.399
+                        201.347.296
                     </td>
                     <td>
                         <span class="flags star-empty" data-idtitulo="1016" onclick="ToogleFavorito(this)"></span>
@@ -1319,11 +1319,11 @@
                             </span>
                         </a>
                     </td>
-                    <td class="right tar" data-field="UltimoPrecio" data-order="0,022" data-quoteStyle='{"flash":"yes", "ElementToFlash": "148389-2" }'>
+                    <td class="right tar" data-field="UltimoPrecio" data-order="0,021" data-quoteStyle='{"flash":"yes", "ElementToFlash": "148389-2" }'>
                         0,02
                     </td>
-                    <td class="down text-right" data-field="Variacion" data-order="-4,34" data-quoteStyle='{"ValueChange": false, "flash":"no", "CssChange":true}'>
-                        <i class="sprite-inline sprite-arrow mr5"></i><span class="ml15" data-field="Variacion">-4,34</span>%
+                    <td class="down text-right" data-field="Variacion" data-order="-8,70" data-quoteStyle='{"ValueChange": false, "flash":"no", "CssChange":true}'>
+                        <i class="sprite-inline sprite-arrow mr5"></i><span class="ml15" data-field="Variacion">-8,70</span>%
                     </td>
                         <td class="highlightcompra tar pr15">-</td>
                         <td class="highlightcompra tar pr15" data-order="-">-</td>
@@ -1333,17 +1333,17 @@
                     <td data-field="Apertura" class="tar" data-order="0,023">
                         0,02
                     </td>
-                    <td data-field="Minimo" class="tar" data-quoteStyle='{"flash":"onchange"}' data-order="0,022">
+                    <td data-field="Minimo" class="tar" data-quoteStyle='{"flash":"onchange"}' data-order="0,021">
                         0,02
                     </td>
                     <td data-field="Maximo" class="tar" data-quoteStyle='{"flash":"onchange"}' data-order="0,023">
                         0,02
                     </td>
-                    <td data-field="UltimoCierre" class="tar" data-order="0,023">
+                    <td data-field="UltimoCierre" class="tar" data-order="0,021">
                         0,02
                     </td>
                     <td class="tar">
-                        1.098
+                        1.282
                     </td>
                     <td>
                         <span class="flags star-empty" data-idtitulo="148389" onclick="ToogleFavorito(this)"></span>
@@ -1387,7 +1387,7 @@
                         2.267,00
                     </td>
                     <td class="tar">
-                        505.146.803
+                        737.905.666
                     </td>
                     <td>
                         <span class="flags star-empty" data-idtitulo="146898" onclick="ToogleFavorito(this)"></span>
@@ -1407,11 +1407,11 @@
                             </span>
                         </a>
                     </td>
-                    <td class="right tar" data-field="UltimoPrecio" data-order="1,375" data-quoteStyle='{"flash":"yes", "ElementToFlash": "148392-2" }'>
-                        1,38
+                    <td class="right tar" data-field="UltimoPrecio" data-order="1,360" data-quoteStyle='{"flash":"yes", "ElementToFlash": "148392-2" }'>
+                        1,36
                     </td>
-                    <td class="down text-right" data-field="Variacion" data-order="-1,07" data-quoteStyle='{"ValueChange": false, "flash":"no", "CssChange":true}'>
-                        <i class="sprite-inline sprite-arrow mr5"></i><span class="ml15" data-field="Variacion">-1,07</span>%
+                    <td class="down text-right" data-field="Variacion" data-order="-2,16" data-quoteStyle='{"ValueChange": false, "flash":"no", "CssChange":true}'>
+                        <i class="sprite-inline sprite-arrow mr5"></i><span class="ml15" data-field="Variacion">-2,16</span>%
                     </td>
                         <td class="highlightcompra tar pr15">-</td>
                         <td class="highlightcompra tar pr15" data-order="-">-</td>
@@ -1421,17 +1421,17 @@
                     <td data-field="Apertura" class="tar" data-order="1,375">
                         1,38
                     </td>
-                    <td data-field="Minimo" class="tar" data-quoteStyle='{"flash":"onchange"}' data-order="1,375">
-                        1,38
+                    <td data-field="Minimo" class="tar" data-quoteStyle='{"flash":"onchange"}' data-order="1,350">
+                        1,35
                     </td>
                     <td data-field="Maximo" class="tar" data-quoteStyle='{"flash":"onchange"}' data-order="1,400">
                         1,40
                     </td>
-                    <td data-field="UltimoCierre" class="tar" data-order="1,390">
-                        1,39
+                    <td data-field="UltimoCierre" class="tar" data-order="1,360">
+                        1,36
                     </td>
                     <td class="tar">
-                        161
+                        973
                     </td>
                     <td>
                         <span class="flags star-empty" data-idtitulo="148392" onclick="ToogleFavorito(this)"></span>
@@ -1451,11 +1451,11 @@
                             </span>
                         </a>
                     </td>
-                    <td class="right tar" data-field="UltimoPrecio" data-order="1095,000" data-quoteStyle='{"flash":"yes", "ElementToFlash": "34271-2" }'>
-                        1.095,00
+                    <td class="right tar" data-field="UltimoPrecio" data-order="1109,000" data-quoteStyle='{"flash":"yes", "ElementToFlash": "34271-2" }'>
+                        1.109,00
                     </td>
-                    <td class="up text-right" data-field="Variacion" data-order="1,38" data-quoteStyle='{"ValueChange": false, "flash":"no", "CssChange":true}'>
-                        <i class="sprite-inline sprite-arrow mr5"></i><span class="ml15" data-field="Variacion">1,38</span>%
+                    <td class="up text-right" data-field="Variacion" data-order="2,68" data-quoteStyle='{"ValueChange": false, "flash":"no", "CssChange":true}'>
+                        <i class="sprite-inline sprite-arrow mr5"></i><span class="ml15" data-field="Variacion">2,68</span>%
                     </td>
                         <td class="highlightcompra tar pr15">-</td>
                         <td class="highlightcompra tar pr15" data-order="-">-</td>
@@ -1475,7 +1475,7 @@
                         1.080,00
                     </td>
                     <td class="tar">
-                        874.463.749
+                        1.563.400.773
                     </td>
                     <td>
                         <span class="flags star-empty" data-idtitulo="34271" onclick="ToogleFavorito(this)"></span>
@@ -1495,11 +1495,11 @@
                             </span>
                         </a>
                     </td>
-                    <td class="right tar" data-field="UltimoPrecio" data-order="0,668" data-quoteStyle='{"flash":"yes", "ElementToFlash": "148393-2" }'>
-                        0,67
+                    <td class="right tar" data-field="UltimoPrecio" data-order="0,687" data-quoteStyle='{"flash":"yes", "ElementToFlash": "148393-2" }'>
+                        0,69
                     </td>
-                    <td class="up text-right" data-field="Variacion" data-order="1,82" data-quoteStyle='{"ValueChange": false, "flash":"no", "CssChange":true}'>
-                        <i class="sprite-inline sprite-arrow mr5"></i><span class="ml15" data-field="Variacion">1,82</span>%
+                    <td class="up text-right" data-field="Variacion" data-order="4,73" data-quoteStyle='{"ValueChange": false, "flash":"no", "CssChange":true}'>
+                        <i class="sprite-inline sprite-arrow mr5"></i><span class="ml15" data-field="Variacion">4,73</span>%
                     </td>
                         <td class="highlightcompra tar pr15">-</td>
                         <td class="highlightcompra tar pr15" data-order="-">-</td>
@@ -1512,14 +1512,14 @@
                     <td data-field="Minimo" class="tar" data-quoteStyle='{"flash":"onchange"}' data-order="0,650">
                         0,65
                     </td>
-                    <td data-field="Maximo" class="tar" data-quoteStyle='{"flash":"onchange"}' data-order="0,675">
-                        0,68
+                    <td data-field="Maximo" class="tar" data-quoteStyle='{"flash":"onchange"}' data-order="0,687">
+                        0,69
                     </td>
-                    <td data-field="UltimoCierre" class="tar" data-order="0,656">
-                        0,66
+                    <td data-field="UltimoCierre" class="tar" data-order="0,687">
+                        0,69
                     </td>
                     <td class="tar">
-                        2.771
+                        12.123
                     </td>
                     <td>
                         <span class="flags star-empty" data-idtitulo="148393" onclick="ToogleFavorito(this)"></span>
@@ -1539,11 +1539,11 @@
                             </span>
                         </a>
                     </td>
-                    <td class="right tar" data-field="UltimoPrecio" data-order="4725,000" data-quoteStyle='{"flash":"yes", "ElementToFlash": "3445-2" }'>
-                        4.725,00
+                    <td class="right tar" data-field="UltimoPrecio" data-order="4772,500" data-quoteStyle='{"flash":"yes", "ElementToFlash": "3445-2" }'>
+                        4.772,50
                     </td>
-                    <td class="up text-right" data-field="Variacion" data-order="1,01" data-quoteStyle='{"ValueChange": false, "flash":"no", "CssChange":true}'>
-                        <i class="sprite-inline sprite-arrow mr5"></i><span class="ml15" data-field="Variacion">1,01</span>%
+                    <td class="up text-right" data-field="Variacion" data-order="2,03" data-quoteStyle='{"ValueChange": false, "flash":"no", "CssChange":true}'>
+                        <i class="sprite-inline sprite-arrow mr5"></i><span class="ml15" data-field="Variacion">2,03</span>%
                     </td>
                         <td class="highlightcompra tar pr15">-</td>
                         <td class="highlightcompra tar pr15" data-order="-">-</td>
@@ -1553,8 +1553,8 @@
                     <td data-field="Apertura" class="tar" data-order="4715,000">
                         4.715,00
                     </td>
-                    <td data-field="Minimo" class="tar" data-quoteStyle='{"flash":"onchange"}' data-order="4715,000">
-                        4.715,00
+                    <td data-field="Minimo" class="tar" data-quoteStyle='{"flash":"onchange"}' data-order="4652,500">
+                        4.652,50
                     </td>
                     <td data-field="Maximo" class="tar" data-quoteStyle='{"flash":"onchange"}' data-order="4910,000">
                         4.910,00
@@ -1563,7 +1563,7 @@
                         4.677,50
                     </td>
                     <td class="tar">
-                        12.401.442.093
+                        16.810.388.540
                     </td>
                     <td>
                         <span class="flags star-empty" data-idtitulo="3445" onclick="ToogleFavorito(this)"></span>
@@ -1597,8 +1597,8 @@
                     <td data-field="Apertura" class="tar" data-order="2,860">
                         2,86
                     </td>
-                    <td data-field="Minimo" class="tar" data-quoteStyle='{"flash":"onchange"}' data-order="2,850">
-                        2,85
+                    <td data-field="Minimo" class="tar" data-quoteStyle='{"flash":"onchange"}' data-order="2,810">
+                        2,81
                     </td>
                     <td data-field="Maximo" class="tar" data-quoteStyle='{"flash":"onchange"}' data-order="2,960">
                         2,96
@@ -1607,7 +1607,7 @@
                         2,83
                     </td>
                     <td class="tar">
-                        98.345
+                        109.475
                     </td>
                     <td>
                         <span class="flags star-empty" data-idtitulo="148394" onclick="ToogleFavorito(this)"></span>
@@ -1627,11 +1627,11 @@
                             </span>
                         </a>
                     </td>
-                    <td class="right tar" data-field="UltimoPrecio" data-order="3370,000" data-quoteStyle='{"flash":"yes", "ElementToFlash": "89736-2" }'>
-                        3.370,00
+                    <td class="right tar" data-field="UltimoPrecio" data-order="3365,000" data-quoteStyle='{"flash":"yes", "ElementToFlash": "89736-2" }'>
+                        3.365,00
                     </td>
-                    <td class="up text-right" data-field="Variacion" data-order="0,97" data-quoteStyle='{"ValueChange": false, "flash":"no", "CssChange":true}'>
-                        <i class="sprite-inline sprite-arrow mr5"></i><span class="ml15" data-field="Variacion">0,97</span>%
+                    <td class="up text-right" data-field="Variacion" data-order="0,82" data-quoteStyle='{"ValueChange": false, "flash":"no", "CssChange":true}'>
+                        <i class="sprite-inline sprite-arrow mr5"></i><span class="ml15" data-field="Variacion">0,82</span>%
                     </td>
                         <td class="highlightcompra tar pr15">-</td>
                         <td class="highlightcompra tar pr15" data-order="-">-</td>
@@ -1651,14 +1651,14 @@
                         3.337,50
                     </td>
                     <td class="tar">
-                        1.520.888.135
+                        2.041.066.695
                     </td>
                     <td>
                         <span class="flags star-empty" data-idtitulo="89736" onclick="ToogleFavorito(this)"></span>
                     </td>
                 </tr>
                 <tr data-tituloID="148390-2" data-cantidad="1">
-                    <td class="tal links neutral mw145" data-field="IDTitulo" 
+                    <td class="tal links down mw145" data-field="IDTitulo" 
                                                 data-quoteStyle='{"ValueChange": false, "flash":"no", "CssChange":true }'>
                         <i class="icono-simbolo mr10 fl lomad" data-toggle="tooltip" data-placement="top" title="Loma Negra Compa&#241;ia Industrial Argentina Sa"></i>
                         <a href="/Titulo/Index/148390" data-url="/Titulo/Index/148390" data-symbol="LOMAD" data-toggle="tooltip" data-placement="top" title="Loma Negra Compa&#241;ia Industrial Argentina Sa">
@@ -1671,11 +1671,11 @@
                             </span>
                         </a>
                     </td>
-                    <td class="right tar" data-field="UltimoPrecio" data-order="2,035" data-quoteStyle='{"flash":"yes", "ElementToFlash": "148390-2" }'>
-                        2,04
+                    <td class="right tar" data-field="UltimoPrecio" data-order="1,980" data-quoteStyle='{"flash":"yes", "ElementToFlash": "148390-2" }'>
+                        1,98
                     </td>
-                    <td class="neutral text-right" data-field="Variacion" data-order="0" data-quoteStyle='{"ValueChange": false, "flash":"no", "CssChange":true}'>
-                        <i class="sprite-inline sprite-arrow mr5"></i><span class="ml15" data-field="Variacion">0</span>%
+                    <td class="down text-right" data-field="Variacion" data-order="-2,70" data-quoteStyle='{"ValueChange": false, "flash":"no", "CssChange":true}'>
+                        <i class="sprite-inline sprite-arrow mr5"></i><span class="ml15" data-field="Variacion">-2,70</span>%
                     </td>
                         <td class="highlightcompra tar pr15">-</td>
                         <td class="highlightcompra tar pr15" data-order="-">-</td>
@@ -1691,11 +1691,11 @@
                     <td data-field="Maximo" class="tar" data-quoteStyle='{"flash":"onchange"}' data-order="2,045">
                         2,05
                     </td>
-                    <td data-field="UltimoCierre" class="tar" data-order="2,035">
-                        2,04
+                    <td data-field="UltimoCierre" class="tar" data-order="1,980">
+                        1,98
                     </td>
                     <td class="tar">
-                        17.639
+                        19.847
                     </td>
                     <td>
                         <span class="flags star-empty" data-idtitulo="148390" onclick="ToogleFavorito(this)"></span>
@@ -1715,11 +1715,11 @@
                             </span>
                         </a>
                     </td>
-                    <td class="right tar" data-field="UltimoPrecio" data-order="1990,000" data-quoteStyle='{"flash":"yes", "ElementToFlash": "1656-2" }'>
-                        1.990,00
+                    <td class="right tar" data-field="UltimoPrecio" data-order="2014,000" data-quoteStyle='{"flash":"yes", "ElementToFlash": "1656-2" }'>
+                        2.014,00
                     </td>
-                    <td class="up text-right" data-field="Variacion" data-order="2,84" data-quoteStyle='{"ValueChange": false, "flash":"no", "CssChange":true}'>
-                        <i class="sprite-inline sprite-arrow mr5"></i><span class="ml15" data-field="Variacion">2,84</span>%
+                    <td class="up text-right" data-field="Variacion" data-order="4,08" data-quoteStyle='{"ValueChange": false, "flash":"no", "CssChange":true}'>
+                        <i class="sprite-inline sprite-arrow mr5"></i><span class="ml15" data-field="Variacion">4,08</span>%
                     </td>
                         <td class="highlightcompra tar pr15">-</td>
                         <td class="highlightcompra tar pr15" data-order="-">-</td>
@@ -1739,7 +1739,7 @@
                         1.935,00
                     </td>
                     <td class="tar">
-                        681.392.471
+                        964.545.685
                     </td>
                     <td>
                         <span class="flags star-empty" data-idtitulo="1656" onclick="ToogleFavorito(this)"></span>
@@ -1759,11 +1759,11 @@
                             </span>
                         </a>
                     </td>
-                    <td class="right tar" data-field="UltimoPrecio" data-order="1,205" data-quoteStyle='{"flash":"yes", "ElementToFlash": "148399-2" }'>
+                    <td class="right tar" data-field="UltimoPrecio" data-order="1,210" data-quoteStyle='{"flash":"yes", "ElementToFlash": "148399-2" }'>
                         1,21
                     </td>
-                    <td class="up text-right" data-field="Variacion" data-order="5,24" data-quoteStyle='{"ValueChange": false, "flash":"no", "CssChange":true}'>
-                        <i class="sprite-inline sprite-arrow mr5"></i><span class="ml15" data-field="Variacion">5,24</span>%
+                    <td class="up text-right" data-field="Variacion" data-order="5,67" data-quoteStyle='{"ValueChange": false, "flash":"no", "CssChange":true}'>
+                        <i class="sprite-inline sprite-arrow mr5"></i><span class="ml15" data-field="Variacion">5,67</span>%
                     </td>
                         <td class="highlightcompra tar pr15">-</td>
                         <td class="highlightcompra tar pr15" data-order="-">-</td>
@@ -1783,7 +1783,7 @@
                         1,15
                     </td>
                     <td class="tar">
-                        26.861
+                        29.046
                     </td>
                     <td>
                         <span class="flags star-empty" data-idtitulo="148399" onclick="ToogleFavorito(this)"></span>
@@ -1803,11 +1803,11 @@
                             </span>
                         </a>
                     </td>
-                    <td class="right tar" data-field="UltimoPrecio" data-order="4322,500" data-quoteStyle='{"flash":"yes", "ElementToFlash": "1978-2" }'>
-                        4.322,50
+                    <td class="right tar" data-field="UltimoPrecio" data-order="4355,000" data-quoteStyle='{"flash":"yes", "ElementToFlash": "1978-2" }'>
+                        4.355,00
                     </td>
-                    <td class="up text-right" data-field="Variacion" data-order="2,00" data-quoteStyle='{"ValueChange": false, "flash":"no", "CssChange":true}'>
-                        <i class="sprite-inline sprite-arrow mr5"></i><span class="ml15" data-field="Variacion">2,00</span>%
+                    <td class="up text-right" data-field="Variacion" data-order="2,77" data-quoteStyle='{"ValueChange": false, "flash":"no", "CssChange":true}'>
+                        <i class="sprite-inline sprite-arrow mr5"></i><span class="ml15" data-field="Variacion">2,77</span>%
                     </td>
                         <td class="highlightcompra tar pr15">-</td>
                         <td class="highlightcompra tar pr15" data-order="-">-</td>
@@ -1820,14 +1820,14 @@
                     <td data-field="Minimo" class="tar" data-quoteStyle='{"flash":"onchange"}' data-order="4230,000">
                         4.230,00
                     </td>
-                    <td data-field="Maximo" class="tar" data-quoteStyle='{"flash":"onchange"}' data-order="4370,000">
-                        4.370,00
+                    <td data-field="Maximo" class="tar" data-quoteStyle='{"flash":"onchange"}' data-order="4375,000">
+                        4.375,00
                     </td>
                     <td data-field="UltimoCierre" class="tar" data-order="4237,500">
                         4.237,50
                     </td>
                     <td class="tar">
-                        5.172.540.915
+                        6.643.496.190
                     </td>
                     <td>
                         <span class="flags star-empty" data-idtitulo="1978" onclick="ToogleFavorito(this)"></span>
@@ -1847,11 +1847,11 @@
                             </span>
                         </a>
                     </td>
-                    <td class="right tar" data-field="UltimoPrecio" data-order="2,610" data-quoteStyle='{"flash":"yes", "ElementToFlash": "148388-2" }'>
-                        2,61
+                    <td class="right tar" data-field="UltimoPrecio" data-order="2,635" data-quoteStyle='{"flash":"yes", "ElementToFlash": "148388-2" }'>
+                        2,64
                     </td>
-                    <td class="up text-right" data-field="Variacion" data-order="2,35" data-quoteStyle='{"ValueChange": false, "flash":"no", "CssChange":true}'>
-                        <i class="sprite-inline sprite-arrow mr5"></i><span class="ml15" data-field="Variacion">2,35</span>%
+                    <td class="up text-right" data-field="Variacion" data-order="3,33" data-quoteStyle='{"ValueChange": false, "flash":"no", "CssChange":true}'>
+                        <i class="sprite-inline sprite-arrow mr5"></i><span class="ml15" data-field="Variacion">3,33</span>%
                     </td>
                         <td class="highlightcompra tar pr15">-</td>
                         <td class="highlightcompra tar pr15" data-order="-">-</td>
@@ -1871,14 +1871,14 @@
                         2,55
                     </td>
                     <td class="tar">
-                        202.443
+                        262.940
                     </td>
                     <td>
                         <span class="flags star-empty" data-idtitulo="148388" onclick="ToogleFavorito(this)"></span>
                     </td>
                 </tr>
                 <tr data-tituloID="83755-2" data-cantidad="1">
-                    <td class="tal links down mw145" data-field="IDTitulo" 
+                    <td class="tal links up mw145" data-field="IDTitulo" 
                                                 data-quoteStyle='{"ValueChange": false, "flash":"no", "CssChange":true }'>
                         <i class="icono-simbolo mr10 fl supv" data-toggle="tooltip" data-placement="top" title="Grupo Supervielle S.A."></i>
                         <a href="/Titulo/Index/83755" data-url="/Titulo/Index/83755" data-symbol="SUPV" data-toggle="tooltip" data-placement="top" title="Grupo Supervielle S.A.">
@@ -1891,11 +1891,11 @@
                             </span>
                         </a>
                     </td>
-                    <td class="right tar" data-field="UltimoPrecio" data-order="1690,000" data-quoteStyle='{"flash":"yes", "ElementToFlash": "83755-2" }'>
-                        1.690,00
+                    <td class="right tar" data-field="UltimoPrecio" data-order="1721,000" data-quoteStyle='{"flash":"yes", "ElementToFlash": "83755-2" }'>
+                        1.721,00
                     </td>
-                    <td class="down text-right" data-field="Variacion" data-order="-0,35" data-quoteStyle='{"ValueChange": false, "flash":"no", "CssChange":true}'>
-                        <i class="sprite-inline sprite-arrow mr5"></i><span class="ml15" data-field="Variacion">-0,35</span>%
+                    <td class="up text-right" data-field="Variacion" data-order="1,47" data-quoteStyle='{"ValueChange": false, "flash":"no", "CssChange":true}'>
+                        <i class="sprite-inline sprite-arrow mr5"></i><span class="ml15" data-field="Variacion">1,47</span>%
                     </td>
                         <td class="highlightcompra tar pr15">-</td>
                         <td class="highlightcompra tar pr15" data-order="-">-</td>
@@ -1905,8 +1905,8 @@
                     <td data-field="Apertura" class="tar" data-order="1716,000">
                         1.716,00
                     </td>
-                    <td data-field="Minimo" class="tar" data-quoteStyle='{"flash":"onchange"}' data-order="1679,000">
-                        1.679,00
+                    <td data-field="Minimo" class="tar" data-quoteStyle='{"flash":"onchange"}' data-order="1658,000">
+                        1.658,00
                     </td>
                     <td data-field="Maximo" class="tar" data-quoteStyle='{"flash":"onchange"}' data-order="1785,000">
                         1.785,00
@@ -1915,14 +1915,14 @@
                         1.696,00
                     </td>
                     <td class="tar">
-                        889.420.740
+                        2.120.955.829
                     </td>
                     <td>
                         <span class="flags star-empty" data-idtitulo="83755" onclick="ToogleFavorito(this)"></span>
                     </td>
                 </tr>
                 <tr data-tituloID="148387-2" data-cantidad="1">
-                    <td class="tal links down mw145" data-field="IDTitulo" 
+                    <td class="tal links neutral mw145" data-field="IDTitulo" 
                                                 data-quoteStyle='{"ValueChange": false, "flash":"no", "CssChange":true }'>
                         <i class="icono-simbolo mr10 fl supvd" data-toggle="tooltip" data-placement="top" title="Grupo Supervielle S.A."></i>
                         <a href="/Titulo/Index/148387" data-url="/Titulo/Index/148387" data-symbol="SUPVD" data-toggle="tooltip" data-placement="top" title="Grupo Supervielle S.A.">
@@ -1935,11 +1935,11 @@
                             </span>
                         </a>
                     </td>
-                    <td class="right tar" data-field="UltimoPrecio" data-order="1,010" data-quoteStyle='{"flash":"yes", "ElementToFlash": "148387-2" }'>
-                        1,01
+                    <td class="right tar" data-field="UltimoPrecio" data-order="1,020" data-quoteStyle='{"flash":"yes", "ElementToFlash": "148387-2" }'>
+                        1,02
                     </td>
-                    <td class="down text-right" data-field="Variacion" data-order="-0,98" data-quoteStyle='{"ValueChange": false, "flash":"no", "CssChange":true}'>
-                        <i class="sprite-inline sprite-arrow mr5"></i><span class="ml15" data-field="Variacion">-0,98</span>%
+                    <td class="neutral text-right" data-field="Variacion" data-order="0" data-quoteStyle='{"ValueChange": false, "flash":"no", "CssChange":true}'>
+                        <i class="sprite-inline sprite-arrow mr5"></i><span class="ml15" data-field="Variacion">0</span>%
                     </td>
                         <td class="highlightcompra tar pr15">-</td>
                         <td class="highlightcompra tar pr15" data-order="-">-</td>
@@ -1949,8 +1949,8 @@
                     <td data-field="Apertura" class="tar" data-order="1,055">
                         1,06
                     </td>
-                    <td data-field="Minimo" class="tar" data-quoteStyle='{"flash":"onchange"}' data-order="1,010">
-                        1,01
+                    <td data-field="Minimo" class="tar" data-quoteStyle='{"flash":"onchange"}' data-order="1,000">
+                        1,00
                     </td>
                     <td data-field="Maximo" class="tar" data-quoteStyle='{"flash":"onchange"}' data-order="1,075">
                         1,08
@@ -1959,7 +1959,7 @@
                         1,02
                     </td>
                     <td class="tar">
-                        6.094
+                        29.351
                     </td>
                     <td>
                         <span class="flags star-empty" data-idtitulo="148387" onclick="ToogleFavorito(this)"></span>
@@ -1979,11 +1979,11 @@
                             </span>
                         </a>
                     </td>
-                    <td class="right tar" data-field="UltimoPrecio" data-order="3617,500" data-quoteStyle='{"flash":"yes", "ElementToFlash": "2621-2" }'>
-                        3.617,50
+                    <td class="right tar" data-field="UltimoPrecio" data-order="3610,000" data-quoteStyle='{"flash":"yes", "ElementToFlash": "2621-2" }'>
+                        3.610,00
                     </td>
-                    <td class="up text-right" data-field="Variacion" data-order="2,62" data-quoteStyle='{"ValueChange": false, "flash":"no", "CssChange":true}'>
-                        <i class="sprite-inline sprite-arrow mr5"></i><span class="ml15" data-field="Variacion">2,62</span>%
+                    <td class="up text-right" data-field="Variacion" data-order="2,41" data-quoteStyle='{"ValueChange": false, "flash":"no", "CssChange":true}'>
+                        <i class="sprite-inline sprite-arrow mr5"></i><span class="ml15" data-field="Variacion">2,41</span>%
                     </td>
                         <td class="highlightcompra tar pr15">-</td>
                         <td class="highlightcompra tar pr15" data-order="-">-</td>
@@ -2003,14 +2003,14 @@
                         3.525,00
                     </td>
                     <td class="tar">
-                        177.164.775
+                        630.095.635
                     </td>
                     <td>
                         <span class="flags star-empty" data-idtitulo="2621" onclick="ToogleFavorito(this)"></span>
                     </td>
                 </tr>
                 <tr data-tituloID="148396-2" data-cantidad="1">
-                    <td class="tal links up mw145" data-field="IDTitulo" 
+                    <td class="tal links neutral mw145" data-field="IDTitulo" 
                                                 data-quoteStyle='{"ValueChange": false, "flash":"no", "CssChange":true }'>
                         <i class="icono-simbolo mr10 fl tecod" data-toggle="tooltip" data-placement="top" title="Telecom Argentina"></i>
                         <a href="/Titulo/Index/148396" data-url="/Titulo/Index/148396" data-symbol="TECOD" data-toggle="tooltip" data-placement="top" title="Telecom Argentina">
@@ -2023,11 +2023,11 @@
                             </span>
                         </a>
                     </td>
-                    <td class="right tar" data-field="UltimoPrecio" data-order="2,195" data-quoteStyle='{"flash":"yes", "ElementToFlash": "148396-2" }'>
-                        2,20
+                    <td class="right tar" data-field="UltimoPrecio" data-order="2,160" data-quoteStyle='{"flash":"yes", "ElementToFlash": "148396-2" }'>
+                        2,16
                     </td>
-                    <td class="up text-right" data-field="Variacion" data-order="1,62" data-quoteStyle='{"ValueChange": false, "flash":"no", "CssChange":true}'>
-                        <i class="sprite-inline sprite-arrow mr5"></i><span class="ml15" data-field="Variacion">1,62</span>%
+                    <td class="neutral text-right" data-field="Variacion" data-order="0" data-quoteStyle='{"ValueChange": false, "flash":"no", "CssChange":true}'>
+                        <i class="sprite-inline sprite-arrow mr5"></i><span class="ml15" data-field="Variacion">0</span>%
                     </td>
                         <td class="highlightcompra tar pr15">-</td>
                         <td class="highlightcompra tar pr15" data-order="-">-</td>
@@ -2047,14 +2047,14 @@
                         2,16
                     </td>
                     <td class="tar">
-                        2.052
+                        6.157
                     </td>
                     <td>
                         <span class="flags star-empty" data-idtitulo="148396" onclick="ToogleFavorito(this)"></span>
                     </td>
                 </tr>
                 <tr data-tituloID="148386-2" data-cantidad="1">
-                    <td class="tal links down mw145" data-field="IDTitulo" 
+                    <td class="tal links up mw145" data-field="IDTitulo" 
                                                 data-quoteStyle='{"ValueChange": false, "flash":"no", "CssChange":true }'>
                         <i class="icono-simbolo mr10 fl tgn4d" data-toggle="tooltip" data-placement="top" title="Transportadora Gas Del Norte"></i>
                         <a href="/Titulo/Index/148386" data-url="/Titulo/Index/148386" data-symbol="TGN4D" data-toggle="tooltip" data-placement="top" title="Transportadora Gas Del Norte">
@@ -2067,11 +2067,11 @@
                             </span>
                         </a>
                     </td>
-                    <td class="right tar" data-field="UltimoPrecio" data-order="1,625" data-quoteStyle='{"flash":"yes", "ElementToFlash": "148386-2" }'>
-                        1,63
+                    <td class="right tar" data-field="UltimoPrecio" data-order="1,690" data-quoteStyle='{"flash":"yes", "ElementToFlash": "148386-2" }'>
+                        1,69
                     </td>
-                    <td class="down text-right" data-field="Variacion" data-order="-0,61" data-quoteStyle='{"ValueChange": false, "flash":"no", "CssChange":true}'>
-                        <i class="sprite-inline sprite-arrow mr5"></i><span class="ml15" data-field="Variacion">-0,61</span>%
+                    <td class="up text-right" data-field="Variacion" data-order="3,36" data-quoteStyle='{"ValueChange": false, "flash":"no", "CssChange":true}'>
+                        <i class="sprite-inline sprite-arrow mr5"></i><span class="ml15" data-field="Variacion">3,36</span>%
                     </td>
                         <td class="highlightcompra tar pr15">-</td>
                         <td class="highlightcompra tar pr15" data-order="-">-</td>
@@ -2084,14 +2084,14 @@
                     <td data-field="Minimo" class="tar" data-quoteStyle='{"flash":"onchange"}' data-order="1,590">
                         1,59
                     </td>
-                    <td data-field="Maximo" class="tar" data-quoteStyle='{"flash":"onchange"}' data-order="1,660">
-                        1,66
+                    <td data-field="Maximo" class="tar" data-quoteStyle='{"flash":"onchange"}' data-order="1,690">
+                        1,69
                     </td>
-                    <td data-field="UltimoCierre" class="tar" data-order="1,635">
-                        1,64
+                    <td data-field="UltimoCierre" class="tar" data-order="1,690">
+                        1,69
                     </td>
                     <td class="tar">
-                        2.981
+                        3.067
                     </td>
                     <td>
                         <span class="flags star-empty" data-idtitulo="148386" onclick="ToogleFavorito(this)"></span>
@@ -2111,11 +2111,11 @@
                             </span>
                         </a>
                     </td>
-                    <td class="right tar" data-field="UltimoPrecio" data-order="2692,500" data-quoteStyle='{"flash":"yes", "ElementToFlash": "33643-2" }'>
-                        2.692,50
+                    <td class="right tar" data-field="UltimoPrecio" data-order="2755,000" data-quoteStyle='{"flash":"yes", "ElementToFlash": "33643-2" }'>
+                        2.755,00
                     </td>
-                    <td class="up text-right" data-field="Variacion" data-order="0,65" data-quoteStyle='{"ValueChange": false, "flash":"no", "CssChange":true}'>
-                        <i class="sprite-inline sprite-arrow mr5"></i><span class="ml15" data-field="Variacion">0,65</span>%
+                    <td class="up text-right" data-field="Variacion" data-order="2,99" data-quoteStyle='{"ValueChange": false, "flash":"no", "CssChange":true}'>
+                        <i class="sprite-inline sprite-arrow mr5"></i><span class="ml15" data-field="Variacion">2,99</span>%
                     </td>
                         <td class="highlightcompra tar pr15">-</td>
                         <td class="highlightcompra tar pr15" data-order="-">-</td>
@@ -2128,14 +2128,14 @@
                     <td data-field="Minimo" class="tar" data-quoteStyle='{"flash":"onchange"}' data-order="2615,000">
                         2.615,00
                     </td>
-                    <td data-field="Maximo" class="tar" data-quoteStyle='{"flash":"onchange"}' data-order="2755,000">
-                        2.755,00
+                    <td data-field="Maximo" class="tar" data-quoteStyle='{"flash":"onchange"}' data-order="2790,000">
+                        2.790,00
                     </td>
                     <td data-field="UltimoCierre" class="tar" data-order="2675,000">
                         2.675,00
                     </td>
                     <td class="tar">
-                        502.129.705
+                        913.922.885
                     </td>
                     <td>
                         <span class="flags star-empty" data-idtitulo="33643" onclick="ToogleFavorito(this)"></span>
@@ -2155,11 +2155,11 @@
                             </span>
                         </a>
                     </td>
-                    <td class="right tar" data-field="UltimoPrecio" data-order="7350,000" data-quoteStyle='{"flash":"yes", "ElementToFlash": "2681-2" }'>
-                        7.350,00
+                    <td class="right tar" data-field="UltimoPrecio" data-order="7425,000" data-quoteStyle='{"flash":"yes", "ElementToFlash": "2681-2" }'>
+                        7.425,00
                     </td>
-                    <td class="up text-right" data-field="Variacion" data-order="2,15" data-quoteStyle='{"ValueChange": false, "flash":"no", "CssChange":true}'>
-                        <i class="sprite-inline sprite-arrow mr5"></i><span class="ml15" data-field="Variacion">2,15</span>%
+                    <td class="up text-right" data-field="Variacion" data-order="3,19" data-quoteStyle='{"ValueChange": false, "flash":"no", "CssChange":true}'>
+                        <i class="sprite-inline sprite-arrow mr5"></i><span class="ml15" data-field="Variacion">3,19</span>%
                     </td>
                         <td class="highlightcompra tar pr15">-</td>
                         <td class="highlightcompra tar pr15" data-order="-">-</td>
@@ -2179,7 +2179,7 @@
                         7.195,00
                     </td>
                     <td class="tar">
-                        2.693.169.380
+                        3.665.871.020
                     </td>
                     <td>
                         <span class="flags star-empty" data-idtitulo="2681" onclick="ToogleFavorito(this)"></span>
@@ -2199,11 +2199,11 @@
                             </span>
                         </a>
                     </td>
-                    <td class="right tar" data-field="UltimoPrecio" data-order="4,485" data-quoteStyle='{"flash":"yes", "ElementToFlash": "148397-2" }'>
-                        4,49
+                    <td class="right tar" data-field="UltimoPrecio" data-order="4,420" data-quoteStyle='{"flash":"yes", "ElementToFlash": "148397-2" }'>
+                        4,42
                     </td>
-                    <td class="up text-right" data-field="Variacion" data-order="2,86" data-quoteStyle='{"ValueChange": false, "flash":"no", "CssChange":true}'>
-                        <i class="sprite-inline sprite-arrow mr5"></i><span class="ml15" data-field="Variacion">2,86</span>%
+                    <td class="up text-right" data-field="Variacion" data-order="1,38" data-quoteStyle='{"ValueChange": false, "flash":"no", "CssChange":true}'>
+                        <i class="sprite-inline sprite-arrow mr5"></i><span class="ml15" data-field="Variacion">1,38</span>%
                     </td>
                         <td class="highlightcompra tar pr15">-</td>
                         <td class="highlightcompra tar pr15" data-order="-">-</td>
@@ -2219,18 +2219,18 @@
                     <td data-field="Maximo" class="tar" data-quoteStyle='{"flash":"onchange"}' data-order="4,525">
                         4,53
                     </td>
-                    <td data-field="UltimoCierre" class="tar" data-order="4,360">
-                        4,36
+                    <td data-field="UltimoCierre" class="tar" data-order="4,420">
+                        4,42
                     </td>
                     <td class="tar">
-                        38.220
+                        41.812
                     </td>
                     <td>
                         <span class="flags star-empty" data-idtitulo="148397" onclick="ToogleFavorito(this)"></span>
                     </td>
                 </tr>
                 <tr data-tituloID="2747-2" data-cantidad="1">
-                    <td class="tal links down mw145" data-field="IDTitulo" 
+                    <td class="tal links up mw145" data-field="IDTitulo" 
                                                 data-quoteStyle='{"ValueChange": false, "flash":"no", "CssChange":true }'>
                         <i class="icono-simbolo mr10 fl tran" data-toggle="tooltip" data-placement="top" title="Transener"></i>
                         <a href="/Titulo/Index/2747" data-url="/Titulo/Index/2747" data-symbol="TRAN" data-toggle="tooltip" data-placement="top" title="Transener">
@@ -2243,11 +2243,11 @@
                             </span>
                         </a>
                     </td>
-                    <td class="right tar" data-field="UltimoPrecio" data-order="2770,000" data-quoteStyle='{"flash":"yes", "ElementToFlash": "2747-2" }'>
-                        2.770,00
+                    <td class="right tar" data-field="UltimoPrecio" data-order="2885,000" data-quoteStyle='{"flash":"yes", "ElementToFlash": "2747-2" }'>
+                        2.885,00
                     </td>
-                    <td class="down text-right" data-field="Variacion" data-order="-1,86" data-quoteStyle='{"ValueChange": false, "flash":"no", "CssChange":true}'>
-                        <i class="sprite-inline sprite-arrow mr5"></i><span class="ml15" data-field="Variacion">-1,86</span>%
+                    <td class="up text-right" data-field="Variacion" data-order="2,21" data-quoteStyle='{"ValueChange": false, "flash":"no", "CssChange":true}'>
+                        <i class="sprite-inline sprite-arrow mr5"></i><span class="ml15" data-field="Variacion">2,21</span>%
                     </td>
                         <td class="highlightcompra tar pr15">-</td>
                         <td class="highlightcompra tar pr15" data-order="-">-</td>
@@ -2257,17 +2257,17 @@
                     <td data-field="Apertura" class="tar" data-order="2800,000">
                         2.800,00
                     </td>
-                    <td data-field="Minimo" class="tar" data-quoteStyle='{"flash":"onchange"}' data-order="2770,000">
-                        2.770,00
+                    <td data-field="Minimo" class="tar" data-quoteStyle='{"flash":"onchange"}' data-order="2680,000">
+                        2.680,00
                     </td>
-                    <td data-field="Maximo" class="tar" data-quoteStyle='{"flash":"onchange"}' data-order="2820,000">
-                        2.820,00
+                    <td data-field="Maximo" class="tar" data-quoteStyle='{"flash":"onchange"}' data-order="2887,500">
+                        2.887,50
                     </td>
                     <td data-field="UltimoCierre" class="tar" data-order="2822,500">
                         2.822,50
                     </td>
                     <td class="tar">
-                        1.223.685.120
+                        2.911.919.355
                     </td>
                     <td>
                         <span class="flags star-empty" data-idtitulo="2747" onclick="ToogleFavorito(this)"></span>
@@ -2287,11 +2287,11 @@
                             </span>
                         </a>
                     </td>
-                    <td class="right tar" data-field="UltimoPrecio" data-order="1,675" data-quoteStyle='{"flash":"yes", "ElementToFlash": "148398-2" }'>
-                        1,68
+                    <td class="right tar" data-field="UltimoPrecio" data-order="1,740" data-quoteStyle='{"flash":"yes", "ElementToFlash": "148398-2" }'>
+                        1,74
                     </td>
-                    <td class="up text-right" data-field="Variacion" data-order="2,13" data-quoteStyle='{"ValueChange": false, "flash":"no", "CssChange":true}'>
-                        <i class="sprite-inline sprite-arrow mr5"></i><span class="ml15" data-field="Variacion">2,13</span>%
+                    <td class="up text-right" data-field="Variacion" data-order="6,09" data-quoteStyle='{"ValueChange": false, "flash":"no", "CssChange":true}'>
+                        <i class="sprite-inline sprite-arrow mr5"></i><span class="ml15" data-field="Variacion">6,09</span>%
                     </td>
                         <td class="highlightcompra tar pr15">-</td>
                         <td class="highlightcompra tar pr15" data-order="-">-</td>
@@ -2301,24 +2301,24 @@
                     <td data-field="Apertura" class="tar" data-order="1,690">
                         1,69
                     </td>
-                    <td data-field="Minimo" class="tar" data-quoteStyle='{"flash":"onchange"}' data-order="1,675">
-                        1,68
+                    <td data-field="Minimo" class="tar" data-quoteStyle='{"flash":"onchange"}' data-order="1,615">
+                        1,62
                     </td>
-                    <td data-field="Maximo" class="tar" data-quoteStyle='{"flash":"onchange"}' data-order="1,715">
-                        1,72
+                    <td data-field="Maximo" class="tar" data-quoteStyle='{"flash":"onchange"}' data-order="1,740">
+                        1,74
                     </td>
                     <td data-field="UltimoCierre" class="tar" data-order="1,640">
                         1,64
                     </td>
                     <td class="tar">
-                        975
+                        6.285
                     </td>
                     <td>
                         <span class="flags star-empty" data-idtitulo="148398" onclick="ToogleFavorito(this)"></span>
                     </td>
                 </tr>
                 <tr data-tituloID="1258-2" data-cantidad="1">
-                    <td class="tal links up mw145" data-field="IDTitulo" 
+                    <td class="tal links down mw145" data-field="IDTitulo" 
                                                 data-quoteStyle='{"ValueChange": false, "flash":"no", "CssChange":true }'>
                         <i class="icono-simbolo mr10 fl txar" data-toggle="tooltip" data-placement="top" title="Ternium Argentina Sa"></i>
                         <a href="/Titulo/Index/1258" data-url="/Titulo/Index/1258" data-symbol="TXAR" data-toggle="tooltip" data-placement="top" title="Ternium Argentina Sa">
@@ -2331,11 +2331,11 @@
                             </span>
                         </a>
                     </td>
-                    <td class="right tar" data-field="UltimoPrecio" data-order="697,500" data-quoteStyle='{"flash":"yes", "ElementToFlash": "1258-2" }'>
-                        697,50
+                    <td class="right tar" data-field="UltimoPrecio" data-order="690,000" data-quoteStyle='{"flash":"yes", "ElementToFlash": "1258-2" }'>
+                        690,00
                     </td>
-                    <td class="up text-right" data-field="Variacion" data-order="0,21" data-quoteStyle='{"ValueChange": false, "flash":"no", "CssChange":true}'>
-                        <i class="sprite-inline sprite-arrow mr5"></i><span class="ml15" data-field="Variacion">0,21</span>%
+                    <td class="down text-right" data-field="Variacion" data-order="-0,86" data-quoteStyle='{"ValueChange": false, "flash":"no", "CssChange":true}'>
+                        <i class="sprite-inline sprite-arrow mr5"></i><span class="ml15" data-field="Variacion">-0,86</span>%
                     </td>
                         <td class="highlightcompra tar pr15">-</td>
                         <td class="highlightcompra tar pr15" data-order="-">-</td>
@@ -2345,8 +2345,8 @@
                     <td data-field="Apertura" class="tar" data-order="692,000">
                         692,00
                     </td>
-                    <td data-field="Minimo" class="tar" data-quoteStyle='{"flash":"onchange"}' data-order="687,500">
-                        687,50
+                    <td data-field="Minimo" class="tar" data-quoteStyle='{"flash":"onchange"}' data-order="683,500">
+                        683,50
                     </td>
                     <td data-field="Maximo" class="tar" data-quoteStyle='{"flash":"onchange"}' data-order="720,000">
                         720,00
@@ -2355,7 +2355,7 @@
                         696,00
                     </td>
                     <td class="tar">
-                        1.336.022.670
+                        1.753.212.895
                     </td>
                     <td>
                         <span class="flags star-empty" data-idtitulo="1258" onclick="ToogleFavorito(this)"></span>
@@ -2375,11 +2375,11 @@
                             </span>
                         </a>
                     </td>
-                    <td class="right tar" data-field="UltimoPrecio" data-order="0,418" data-quoteStyle='{"flash":"yes", "ElementToFlash": "148381-2" }'>
+                    <td class="right tar" data-field="UltimoPrecio" data-order="0,420" data-quoteStyle='{"flash":"yes", "ElementToFlash": "148381-2" }'>
                         0,42
                     </td>
-                    <td class="down text-right" data-field="Variacion" data-order="-0,94" data-quoteStyle='{"ValueChange": false, "flash":"no", "CssChange":true}'>
-                        <i class="sprite-inline sprite-arrow mr5"></i><span class="ml15" data-field="Variacion">-0,94</span>%
+                    <td class="down text-right" data-field="Variacion" data-order="-0,47" data-quoteStyle='{"ValueChange": false, "flash":"no", "CssChange":true}'>
+                        <i class="sprite-inline sprite-arrow mr5"></i><span class="ml15" data-field="Variacion">-0,47</span>%
                     </td>
                         <td class="highlightcompra tar pr15">-</td>
                         <td class="highlightcompra tar pr15" data-order="-">-</td>
@@ -2389,8 +2389,8 @@
                     <td data-field="Apertura" class="tar" data-order="0,425">
                         0,43
                     </td>
-                    <td data-field="Minimo" class="tar" data-quoteStyle='{"flash":"onchange"}' data-order="0,417">
-                        0,42
+                    <td data-field="Minimo" class="tar" data-quoteStyle='{"flash":"onchange"}' data-order="0,412">
+                        0,41
                     </td>
                     <td data-field="Maximo" class="tar" data-quoteStyle='{"flash":"onchange"}' data-order="0,433">
                         0,43
@@ -2399,14 +2399,14 @@
                         0,42
                     </td>
                     <td class="tar">
-                        22.358
+                        24.159
                     </td>
                     <td>
                         <span class="flags star-empty" data-idtitulo="148381" onclick="ToogleFavorito(this)"></span>
                     </td>
                 </tr>
                 <tr data-tituloID="108730-2" data-cantidad="1">
-                    <td class="tal links down mw145" data-field="IDTitulo" 
+                    <td class="tal links neutral mw145" data-field="IDTitulo" 
                                                 data-quoteStyle='{"ValueChange": false, "flash":"no", "CssChange":true }'>
                         <i class="icono-simbolo mr10 fl valo" data-toggle="tooltip" data-placement="top" title="Banco de Valores S.A."></i>
                         <a href="/Titulo/Index/108730" data-url="/Titulo/Index/108730" data-symbol="VALO" data-toggle="tooltip" data-placement="top" title="Banco de Valores S.A.">
@@ -2419,11 +2419,11 @@
                             </span>
                         </a>
                     </td>
-                    <td class="right tar" data-field="UltimoPrecio" data-order="517,000" data-quoteStyle='{"flash":"yes", "ElementToFlash": "108730-2" }'>
-                        517,00
+                    <td class="right tar" data-field="UltimoPrecio" data-order="518,000" data-quoteStyle='{"flash":"yes", "ElementToFlash": "108730-2" }'>
+                        518,00
                     </td>
-                    <td class="down text-right" data-field="Variacion" data-order="-0,19" data-quoteStyle='{"ValueChange": false, "flash":"no", "CssChange":true}'>
-                        <i class="sprite-inline sprite-arrow mr5"></i><span class="ml15" data-field="Variacion">-0,19</span>%
+                    <td class="neutral text-right" data-field="Variacion" data-order="0" data-quoteStyle='{"ValueChange": false, "flash":"no", "CssChange":true}'>
+                        <i class="sprite-inline sprite-arrow mr5"></i><span class="ml15" data-field="Variacion">0</span>%
                     </td>
                         <td class="highlightcompra tar pr15">-</td>
                         <td class="highlightcompra tar pr15" data-order="-">-</td>
@@ -2443,7 +2443,7 @@
                         518,00
                     </td>
                     <td class="tar">
-                        1.001.166.949
+                        1.080.646.996
                     </td>
                     <td>
                         <span class="flags star-empty" data-idtitulo="108730" onclick="ToogleFavorito(this)"></span>
@@ -2463,11 +2463,11 @@
                             </span>
                         </a>
                     </td>
-                    <td class="right tar" data-field="UltimoPrecio" data-order="0,313" data-quoteStyle='{"flash":"yes", "ElementToFlash": "2804-2" }'>
+                    <td class="right tar" data-field="UltimoPrecio" data-order="0,310" data-quoteStyle='{"flash":"yes", "ElementToFlash": "2804-2" }'>
                         0,31
                     </td>
-                    <td class="down text-right" data-field="Variacion" data-order="-1,88" data-quoteStyle='{"ValueChange": false, "flash":"no", "CssChange":true}'>
-                        <i class="sprite-inline sprite-arrow mr5"></i><span class="ml15" data-field="Variacion">-1,88</span>%
+                    <td class="down text-right" data-field="Variacion" data-order="-2,82" data-quoteStyle='{"ValueChange": false, "flash":"no", "CssChange":true}'>
+                        <i class="sprite-inline sprite-arrow mr5"></i><span class="ml15" data-field="Variacion">-2,82</span>%
                     </td>
                         <td class="highlightcompra tar pr15">-</td>
                         <td class="highlightcompra tar pr15" data-order="-">-</td>
@@ -2483,8 +2483,8 @@
                     <td data-field="Maximo" class="tar" data-quoteStyle='{"flash":"onchange"}' data-order="0,314">
                         0,31
                     </td>
-                    <td data-field="UltimoCierre" class="tar" data-order="0,319">
-                        0,32
+                    <td data-field="UltimoCierre" class="tar" data-order="0,310">
+                        0,31
                     </td>
                     <td class="tar">
                         1.855
@@ -2507,11 +2507,11 @@
                             </span>
                         </a>
                     </td>
-                    <td class="right tar" data-field="UltimoPrecio" data-order="5780,000" data-quoteStyle='{"flash":"yes", "ElementToFlash": "2846-2" }'>
-                        5.780,00
+                    <td class="right tar" data-field="UltimoPrecio" data-order="5850,000" data-quoteStyle='{"flash":"yes", "ElementToFlash": "2846-2" }'>
+                        5.850,00
                     </td>
-                    <td class="up text-right" data-field="Variacion" data-order="1,67" data-quoteStyle='{"ValueChange": false, "flash":"no", "CssChange":true}'>
-                        <i class="sprite-inline sprite-arrow mr5"></i><span class="ml15" data-field="Variacion">1,67</span>%
+                    <td class="up text-right" data-field="Variacion" data-order="2,90" data-quoteStyle='{"ValueChange": false, "flash":"no", "CssChange":true}'>
+                        <i class="sprite-inline sprite-arrow mr5"></i><span class="ml15" data-field="Variacion">2,90</span>%
                     </td>
                         <td class="highlightcompra tar pr15">-</td>
                         <td class="highlightcompra tar pr15" data-order="-">-</td>
@@ -2531,7 +2531,7 @@
                         5.685,00
                     </td>
                     <td class="tar">
-                        9.229.886.825
+                        14.688.572.970
                     </td>
                     <td>
                         <span class="flags star-empty" data-idtitulo="2846" onclick="ToogleFavorito(this)"></span>
@@ -2551,11 +2551,11 @@
                             </span>
                         </a>
                     </td>
-                    <td class="right tar" data-field="UltimoPrecio" data-order="3,500" data-quoteStyle='{"flash":"yes", "ElementToFlash": "138140-2" }'>
-                        3,50
+                    <td class="right tar" data-field="UltimoPrecio" data-order="3,520" data-quoteStyle='{"flash":"yes", "ElementToFlash": "138140-2" }'>
+                        3,52
                     </td>
-                    <td class="up text-right" data-field="Variacion" data-order="1,59" data-quoteStyle='{"ValueChange": false, "flash":"no", "CssChange":true}'>
-                        <i class="sprite-inline sprite-arrow mr5"></i><span class="ml15" data-field="Variacion">1,59</span>%
+                    <td class="up text-right" data-field="Variacion" data-order="2,17" data-quoteStyle='{"ValueChange": false, "flash":"no", "CssChange":true}'>
+                        <i class="sprite-inline sprite-arrow mr5"></i><span class="ml15" data-field="Variacion">2,17</span>%
                     </td>
                         <td class="highlightcompra tar pr15">-</td>
                         <td class="highlightcompra tar pr15" data-order="-">-</td>
@@ -2575,7 +2575,7 @@
                         3,45
                     </td>
                     <td class="tar">
-                        533.216
+                        592.239
                     </td>
                     <td>
                         <span class="flags star-empty" data-idtitulo="138140" onclick="ToogleFavorito(this)"></span>
